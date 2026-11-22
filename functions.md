@@ -1,4 +1,18 @@
-## Functions
+﻿# Functions
+
+A function is a reusable set of steps. A function with a decorator such as
+`@kitty.green_flag` starts on its own. A normal function is called by name.
+
+## First custom block
+
+```python
+import kitty
+
+def greet(name):
+    kitty.say("Hello " + name)
+
+greet("Ada")
+```
 
 A function is a named chunk of blocks you can run again. Kitty has two kinds.
 
@@ -102,7 +116,7 @@ The block you call looks like the Python function: `greet (name) (loud)`. Kitty 
 
 Each call gets its own number and text variables. Scratch shows them as lists. `greet name` has one row per call. That is why two scripts can call `greet` at the same time and each one still has its own `name`.
 
-Each run of `items = []` or `scores = {}` builds a new list or dictionary for that call. A call to itself gets its own. `return items` hands that same list back, and the caller keeps it. Two names can also point at one list. See [Two names, one list](lists.md#two-names-one-list).
+Each run of `items = []` or `scores = {}` builds a new list or dictionary for that call. A call to itself gets its own. `return items` hands that same list back, and the caller keeps it. Two names can also point at one list. See [Two names, one list](lists#two-names-one-list).
 
 ### Screen refresh
 
@@ -237,7 +251,7 @@ class Cat(kitty.Sprite):
 
 `self.hp` is the sprite's variable. `n` belongs to that call. The answer is `7`.
 
-Call a number or boolean method on the sprite that defines it. `mouse.score_plus(3)` does not work, because the saved answer stays on the mouse. A method that does not return can be called on another sprite. That sends a message and waits. See [Sprites](sprites.md#sprites).
+Call a number or boolean method on the sprite that defines it. `mouse.score_plus(3)` does not work, because the saved answer stays on the mouse. A method that does not return can be called on another sprite. That sends a message and waits. See [Sprites](sprites#sprites).
 
 ### Lambda
 
@@ -269,3 +283,4 @@ class Cat(kitty.Sprite):
     def start(self):
         self.say(self.hit(1))
 ```
+

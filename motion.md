@@ -1,4 +1,4 @@
-## Motion
+﻿## Motion
 
 Menu targets accept a sprite name. `mouse` is the same as `mouse-pointer`.
 
@@ -239,3 +239,4 @@ The sprite's direction.
 ```python
 kitty.say(kitty.direction())
 ```
+

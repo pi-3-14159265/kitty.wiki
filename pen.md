@@ -1,4 +1,4 @@
-## Pen
+﻿## Pen
 
 These blocks turn on the Pen extension.
 
@@ -101,3 +101,4 @@ Change one part of the pen.
 kitty.change_pen("color", 10)
 kitty.change_pen("transparency", 5)
 ```
+

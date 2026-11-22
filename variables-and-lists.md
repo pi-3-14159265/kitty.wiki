@@ -1,6 +1,6 @@
-## Variables and lists
+﻿## Variables and lists
 
-Declaring `score = 0`, `items = [1, 2]`, or `scores = {"ada": 3}` is enough when the Scratch name can match the Python name. Use these functions for a different Scratch name, a monitor, or a value shared by every sprite. List and dictionary behavior is in [Lists](lists.md#lists) and [Dictionaries](dictionaries.md#dictionaries).
+Declaring `score = 0`, `items = [1, 2]`, or `scores = {"ada": 3}` is enough when the Scratch name can match the Python name. Use these functions for a different Scratch name, a monitor, or a value shared by every sprite. List and dictionary behavior is in [Lists](lists#lists) and [Dictionaries](dictionaries#dictionaries).
 
 ### kitty.variable
 
@@ -226,3 +226,4 @@ Hide a list's monitor.
 ```python
 kitty.hide_list(items)
 ```
+

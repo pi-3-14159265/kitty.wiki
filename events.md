@@ -1,6 +1,6 @@
-## Events
+﻿## Events
 
-A hat starts a script when something happens. It sits on a function or on a method. A function keeps one hat. Hats do not take inputs. Custom blocks, which you call yourself, are [Functions](functions.md#functions).
+A hat starts a script when something happens. It sits on a function or on a method. A function keeps one hat. Hats do not take inputs. Custom blocks, which you call yourself, are [Functions](functions#functions).
 
 ### kitty.green_flag
 
@@ -108,9 +108,9 @@ def born():
 
 ### kitty.block
 
-Define a custom block that you call by name. It does not return an answer. A `def` with no decorator and no `return` is the same kind of block. A default of `True` or `False`, or a `bool` note, makes a boolean input. Other defaults are numbers or text. A list or a dictionary cannot be a default. See [Defaults](functions.md#defaults).
+Define a custom block that you call by name. It does not return an answer. A `def` with no decorator and no `return` is the same kind of block. A default of `True` or `False`, or a `bool` note, makes a boolean input. Other defaults are numbers or text. A list or a dictionary cannot be a default. See [Defaults](functions#defaults).
 
-The block runs without screen refresh until it finishes or reaches `kitty.wait`. `warp=True` and `warp=False` do not change that. See [Screen refresh](functions.md#screen-refresh).
+The block runs without screen refresh until it finishes or reaches `kitty.wait`. `warp=True` and `warp=False` do not change that. See [Screen refresh](functions#screen-refresh).
 
 ```python
 @kitty.block
@@ -120,7 +120,7 @@ def greet(name, loud=False):
 
 ### kitty.number
 
-Define a custom block that returns a number or text. The body uses `return`. A `def` that returns a number or text is the same kind of block, even without this decorator. See [Answers](functions.md#answers).
+Define a custom block that returns a number or text. The body uses `return`. A `def` that returns a number or text is the same kind of block, even without this decorator. See [Answers](functions#answers).
 
 The block runs without screen refresh until it finishes or reaches `kitty.wait`. `warp` does not change that.
 
@@ -132,7 +132,7 @@ def double(n):
 
 ### kitty.boolean
 
-Define a custom block that returns true or false. Use it in `if`. The body uses `return` with a comparison, `and`, `or`, `not`, `True`, or `False`. See [Answers](functions.md#answers).
+Define a custom block that returns true or false. Use it in `if`. The body uses `return` with a comparison, `and`, `or`, `not`, `True`, or `False`. See [Answers](functions#answers).
 
 The block runs without screen refresh until it finishes or reaches `kitty.wait`. `warp` does not change that.
 
@@ -170,8 +170,9 @@ def backdrop():
 
 ### kitty.Sprite
 
-A class that inherits `kitty.Sprite` is a sprite. See [Sprites](sprites.md#sprites).
+A class that inherits `kitty.Sprite` is a sprite. See [Sprites](sprites#sprites).
 
 ### kitty.Stage
 
-A class that inherits `kitty.Stage` is the stage. Backdrop declarations belong here. See [Sprites](sprites.md#sprites).
+A class that inherits `kitty.Stage` is the stage. Backdrop declarations belong here. See [Sprites](sprites#sprites).
+

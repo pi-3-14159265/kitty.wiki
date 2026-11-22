@@ -1,4 +1,4 @@
-## Values and math
+﻿## Values and math
 
 A name at the top of a sprite, holding a number, text, list, or dictionary, declares that value. A later assignment compiles to `set`.
 
@@ -60,3 +60,4 @@ kitty.say(round(1.6))
 | `round` | round |
 
 `kitty.sin(90)` is sine of 90 degrees. `math.sin(math.pi / 2)` is the same result, measured in radians. `len` reads the length of a list, a dictionary, or text.
+

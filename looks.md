@@ -1,4 +1,4 @@
-## Looks
+﻿## Looks
 
 ### kitty.say
 
@@ -223,3 +223,4 @@ The size percent.
 ```python
 kitty.say(kitty.size())
 ```
+

@@ -1,4 +1,4 @@
-## Operators
+﻿## Operators
 
 Python writes these as `+`, `-`, `*`, `/`, `//`, `%`, comparisons, `and`, `or`, and `not`. The functions are the same blocks. Number addition is `a + b`, not `kitty.add`.
 
@@ -303,3 +303,4 @@ if "worm" in items:
 if "ada" in scores:
     kitty.say(scores["ada"])
 ```
+

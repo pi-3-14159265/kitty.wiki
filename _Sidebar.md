@@ -3,6 +3,8 @@
 * [Scripts](scripts)
 * [Values and Math](values-and-math)
 * [Choices and Loops](choices-and-loops)
+* [Python and Scratch](scratch-and-python)
+* [Limitations](limitations)
 * [Lists](lists)
 * [Dictionaries](dictionaries)
 * [Functions](functions)

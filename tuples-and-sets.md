@@ -1,4 +1,4 @@
-## Tuples and sets
+﻿## Tuples and sets
 
 A tuple is a list you do not change in place. You can read it, unpack it, and assign a new tuple to the name.
 
@@ -21,3 +21,4 @@ if 3 in seen:
 ```
 
 A set also has `remove`, `pop`, and `clear`.
+

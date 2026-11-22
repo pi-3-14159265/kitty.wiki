@@ -1,4 +1,4 @@
-## Costumes, sounds, and names
+﻿## Costumes, sounds, and names
 
 These add files. They are not stack blocks, and they do not belong inside a loop. Paths are relative to the script. Costume files are `svg`, `png`, or `jpg`. Sounds are usually `wav`.
 
@@ -6,7 +6,7 @@ When creating SVG artwork, center the subject in the SVG canvas. Scratch
 uses `(0, 0)` as the stage center, not the top-left corner. A 64 x 64
 costume should normally put its subject around `(32, 32)`. A 480 x 360
 backdrop should normally put its central scene around `(240, 180)`.
-See [The Scratch screen and SVG coordinates](motion.md#the-scratch-screen-and-svg-coordinates).
+See [The Scratch screen and SVG coordinates](motion#the-scratch-screen-and-svg-coordinates).
 
 ### kitty.costume
 
@@ -82,3 +82,4 @@ Set this sprite's name.
 ```python
 kitty.sprite_name("Felix")
 ```
+

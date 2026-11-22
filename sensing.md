@@ -1,4 +1,4 @@
-## Sensing
+﻿## Sensing
 
 Colors are `"#rrggbb"`, six hex digits. The first pair is red, the next is green, and the last is blue. `00` is none and `ff` is full, so `"#ff0000"` is red, `"#00ff00"` is green, and `"#0000ff"` is blue.
 
@@ -181,3 +181,4 @@ The viewer's Scratch username.
 ```python
 kitty.say(kitty.username())
 ```
+

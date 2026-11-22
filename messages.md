@@ -1,4 +1,4 @@
-## Messages
+﻿## Messages
 
 ### kitty.broadcast
 
@@ -19,3 +19,4 @@ Send a message and wait until every script that received it has finished. Use th
 ```python
 kitty.broadcast_and_wait("go")
 ```
+

@@ -1,8 +1,8 @@
-## Control
+﻿## Control
 
 ### kitty.wait
 
-Pause this script. Other scripts can run during the pause. Inside a custom block, this is also what lets the screen draw between steps. See [Screen refresh](functions.md#screen-refresh).
+Pause this script. Other scripts can run during the pause. Inside a custom block, this is also what lets the screen draw between steps. See [Screen refresh](functions#screen-refresh).
 
 **seconds:** how long to wait.
 
@@ -13,7 +13,7 @@ kitty.wait(0.1)
 
 ### kitty.repeat
 
-Repeat a `with` block. `for _ in range(n)` is the same block. `for i in range(...)` also sets `i`. See [Choices and loops](choices-and-loops.md#choices-and-loops).
+Repeat a `with` block. `for _ in range(n)` is the same block. `for i in range(...)` also sets `i`. See [Choices and loops](choices-and-loops#choices-and-loops).
 
 **times:** how many times.
 
@@ -95,3 +95,4 @@ Remove this clone. The original sprite stays. On the original, this block does n
 ```python
 kitty.delete_clone()
 ```
+

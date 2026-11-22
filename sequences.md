@@ -1,4 +1,4 @@
-## Slices, comprehensions, enumerate, and zip
+﻿## Slices, comprehensions, enumerate, and zip
 
 A slice builds a new list. The new list has its own items, so changing the slice leaves the original list as it was. The step is a whole number.
 
@@ -25,3 +25,4 @@ for a, b in zip(items, counts):
     kitty.say(a)
     kitty.say(b)
 ```
+

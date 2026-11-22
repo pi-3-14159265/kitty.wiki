@@ -1,4 +1,18 @@
-## Sprites
+﻿# Sprites
+
+One `.py` file normally makes one Scratch sprite. The file name becomes the
+sprite name. Use `stage.py` to make the stage.
+
+## First named sprite
+
+```python
+# Cat.py
+import kitty
+
+@kitty.green_flag
+def start():
+    kitty.say("Meow!")
+```
 
 Unless it declares a decorated target or sprite instances, a plain script
 becomes one sprite named after the file. A file named `stage.py` is the stage.
@@ -85,3 +99,4 @@ class Cat(kitty.Sprite):
 Every block function is also a method, so `self.say("hi")` is `kitty.say("hi")`. `self.clone()` creates a clone of this sprite. Declarations, hat decorators, `kitty.length`, `kitty.contains`, and `kitty.math` stay on `kitty`.
 
 A sprite with no costume gets a blue circle. A stage with no backdrop gets a white backdrop named `backdrop1`.
+

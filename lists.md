@@ -1,4 +1,23 @@
-## Lists
+﻿# Lists
+
+A list holds many values in one name. It is like a Scratch list, but Kitty
+uses `0` for the first position.
+
+## First list
+
+```python
+import kitty
+
+items = ["worm", "fish"]
+
+@kitty.green_flag
+def start():
+    kitty.say(items[0])  # worm
+    kitty.say(items[1])  # fish
+    kitty.say(len(items))
+```
+
+Scratch uses item `1` for the first value. Kitty code uses item `[0]`.
 
 Lists start at 0, the same way Python lists do. `items[0]` is the first item. `items[-1]` is the last item. `"last"`, `"all"`, and `"random"` are extra indexes on a one-dimensional list. `"all"` belongs on delete.
 
@@ -142,3 +161,4 @@ kitty.say(board[0][1])
 `paint` points its `grid` at `board`, then changes that square. `board[0][1]` is `8`.
 
 `append`, `extend`, `insert`, `remove`, `pop`, `clear`, and the `kitty` list blocks stay on one-dimensional lists. Change a grid square with `grid[row][col] = value`. `value in grid` still searches every square. A new grid written with `[[...], [...]]` keeps one length for every row.
+

@@ -1,4 +1,4 @@
-## Text
+﻿## Text
 
 Read text the way Python reads it. `text[0]` is the first letter. `text[1:4]` is a slice. `kitty.letter` is the Scratch block, and that block still starts at 1.
 
@@ -21,3 +21,4 @@ kitty.say(f"n={score}")
 ```
 
 `lower`, `lstrip`, and `rstrip` are there too. `strip` removes spaces. `find` returns -1 when the text is missing. An f-string joins the pieces. A format spec such as `f"{n:.2f}"` is not supported.
+
